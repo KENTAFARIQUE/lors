@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<program>
+  <assignment line="1">
+    <variable value="ID1" line="1"/>
+    <number value="0" line="1"/>
+  </assignment>
+  <assignment line="2">
+    <variable value="ID2" line="2"/>
+    <number value="1.0" line="2"/>
+  </assignment>
+  <while_loop line="3">
+    <number value="1" line="3"/>
+    <block>
+      <assignment line="4">
+        <variable value="ID3" line="4"/>
+        <number value="23423" line="4"/>
+      </assignment>
+      <increment line="5">
+        <variable value="ID1" line="5"/>
+      </increment>
+      <assignment line="6">
+        <variable value="ID2" line="6"/>
+        <binary_op value="*" line="6">
+          <number value="234" line="6"/>
+          <binary_op value="-" line="6">
+            <variable value="ID1" line="6"/>
+            <number value="4" line="6"/>
+          </binary_op>
+        </binary_op>
+      </assignment>
+      <if_statement line="7">
+        <binary_op value="&gt;=" line="7">
+          <variable value="ID1" line="7"/>
+          <number value="5" line="7"/>
+        </binary_op>
+        <block>
+          <break line="8"/>
+        </block>
+      </if_statement>
+    </block>
+  </while_loop>
+</program>
